@@ -1,0 +1,89 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "howItWorks": "Cómo Funciona",
+    "plans": "Planes",
+    "useCases": "Casos de Uso",
+    "blog": "Blog",
+    "contact": "Contacto",
+    "dashboard": "Panel"
+  },
+  "hero": {
+    "title": "Revolución en Diagnóstico Dental",
+    "subtitle": "Tecnología AI avanzada para diagnósticos precisos y tratamientos optimizados",
+    "cta": "Comenzar Ahora",
+    "learnMore": "Saber Más"
+  },
+  "features": {
+    "title": "¿Por qué elegir nuestra plataforma?",
+    "ai": {
+      "title": "IA Avanzada",
+      "description": "Algoritmos de machine learning para diagnósticos precisos"
+    },
+    "speed": {
+      "title": "Resultados Rápidos",
+      "description": "Obtén resultados en segundos, no en horas"
+    },
+    "precision": {
+      "title": "Máxima Precisión",
+      "description": "99.7% de precisión en detección de patologías"
+    },
+    "security": {
+      "title": "Seguridad Total",
+      "description": "Cumplimiento HIPAA y encriptación de extremo a extremo"
+    },
+    "support": {
+      "title": "Soporte 24/7",
+      "description": "Asistencia experta cuando la necesites"
+    },
+    "quality": {
+      "title": "Calidad Certificada",
+      "description": "Validado por especialistas dentales reconocidos"
+    }
+  },
+  "howItWorks": {
+    "title": "Cómo Funciona",
+    "step1": {
+      "title": "Sube la Imagen",
+      "description": "Carga radiografías o imágenes intraorales"
+    },
+    "step2": {
+      "title": "Análisis IA",
+      "description": "Nuestro algoritmo analiza la imagen automáticamente"
+    },
+    "step3": {
+      "title": "Recibe Resultados",
+      "description": "Obtén un informe detallado con recomendaciones"
+    }
+  },
+  "plans": {
+    "title": "Planes y Paquetes",
+    "subtitle": "Elige el plan que mejor se adapte a tu consulta",
+    "basic": {
+      "name": "Básico",
+      "price": "$99",
+      "credits": "100 créditos",
+      "features": ["Análisis básico", "Soporte email", "Reportes PDF"]
+    },
+    "professional": {
+      "name": "Profesional",
+      "price": "$299",
+      "credits": "500 créditos",
+      "features": ["Análisis avanzado", "Soporte prioritario", "API acceso", "Reportes personalizados"]
+    },
+    "enterprise": {
+      "name": "Empresa",
+      "price": "Personalizado",
+      "credits": "Ilimitados",
+      "features": ["Todo incluido", "Integración personalizada", "Soporte 24/7", "Entrenamiento"]
+    }
+  },
+  "dashboard": {
+    "welcome": "Bienvenido, Dr.",
+    "credits": "Créditos",
+    "remaining": "Restantes",
+    "purchaseHistory": "Historial de Compras",
+    "invoices": "Facturas",
+    "usage": "Uso del Mes"
+  }
+}

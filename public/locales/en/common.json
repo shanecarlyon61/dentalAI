@@ -1,0 +1,89 @@
+{
+  "nav": {
+    "home": "Home",
+    "howItWorks": "How It Works",
+    "plans": "Plans",
+    "useCases": "Use Cases",
+    "blog": "Blog",
+    "contact": "Contact",
+    "dashboard": "Dashboard"
+  },
+  "hero": {
+    "title": "Dental Diagnosis Revolution",
+    "subtitle": "Advanced AI technology for precise diagnostics and optimized treatments",
+    "cta": "Get Started",
+    "learnMore": "Learn More"
+  },
+  "features": {
+    "title": "Why choose our platform?",
+    "ai": {
+      "title": "Advanced AI",
+      "description": "Machine learning algorithms for precise diagnostics"
+    },
+    "speed": {
+      "title": "Fast Results",
+      "description": "Get results in seconds, not hours"
+    },
+    "precision": {
+      "title": "Maximum Precision",
+      "description": "99.7% accuracy in pathology detection"
+    },
+    "security": {
+      "title": "Total Security",
+      "description": "HIPAA compliance and end-to-end encryption"
+    },
+    "support": {
+      "title": "24/7 Support",
+      "description": "Expert assistance when you need it"
+    },
+    "quality": {
+      "title": "Certified Quality",
+      "description": "Validated by recognized dental specialists"
+    }
+  },
+  "howItWorks": {
+    "title": "How It Works",
+    "step1": {
+      "title": "Upload Image",
+      "description": "Upload X-rays or intraoral images"
+    },
+    "step2": {
+      "title": "AI Analysis",
+      "description": "Our algorithm analyzes the image automatically"
+    },
+    "step3": {
+      "title": "Get Results",
+      "description": "Receive a detailed report with recommendations"
+    }
+  },
+  "plans": {
+    "title": "Plans & Packages",
+    "subtitle": "Choose the plan that best fits your practice",
+    "basic": {
+      "name": "Basic",
+      "price": "$99",
+      "credits": "100 credits",
+      "features": ["Basic analysis", "Email support", "PDF reports"]
+    },
+    "professional": {
+      "name": "Professional",
+      "price": "$299",
+      "credits": "500 credits",
+      "features": ["Advanced analysis", "Priority support", "API access", "Custom reports"]
+    },
+    "enterprise": {
+      "name": "Enterprise",
+      "price": "Custom",
+      "credits": "Unlimited",
+      "features": ["Everything included", "Custom integration", "24/7 support", "Training"]
+    }
+  },
+  "dashboard": {
+    "welcome": "Welcome, Dr.",
+    "credits": "Credits",
+    "remaining": "Remaining",
+    "purchaseHistory": "Purchase History",
+    "invoices": "Invoices",
+    "usage": "Monthly Usage"
+  }
+}
